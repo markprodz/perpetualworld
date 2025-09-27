@@ -1,0 +1,7 @@
+# Ignore server environment files
+/vendor/
+.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
